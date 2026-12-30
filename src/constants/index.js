@@ -232,7 +232,7 @@ const projects = [
     ],
     // image: pg5,
     source_code_link: "https://github.com/HaiderMalikk/RedditJams",
-    live_site_link: "https://redditjams.com", // This project has a website link
+    live_site_link: "https://reddit-jams-website.vercel.app/", // This project has a website link
   },
   {
     name: "Mood Atlas",
